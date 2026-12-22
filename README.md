@@ -23,10 +23,9 @@
 
 - 🎓 **B.Tech in Computer Science & Engineering** @ **Amity University, Uttar Pradesh** *(2023–2027 · CGPA: **8.64/10**)*
 - 💼 **Ex-Software Intern** @ **Hitachi Systems Pvt. Ltd.** — Built FastAPI RESTful APIs for an AI-powered Video-to-Presentation framework, cutting generation time and system latency by **65%**.
-- 🧩 **AI Engineer** @ **Plexus** — Designed backend AI orchestrations, multi-agent communication, and typed handoffs for an autonomous medical diagnostic training platform.
 - 📄 **Published Researcher** — Presented *"Explainable Multimodal Deep Learning Framework for Chest Disease Diagnosis from X-ray Images and Radiology Reports"* at **STSD-2026**.
 - 📈 **Competitive Programmer** — **900+ DSA problems** solved across LeetCode, Codeforces, GeeksforGeeks & Coding Ninjas | **1850+ LeetCode rating**.
-- 🌍 **Open Source** — Contributor to `sugar-ai` (RAG pipeline optimization) and `hushh_Tech_website` (GSSoC participant).
+- 🌍 **Open Source** — Contributor to `sugar-ai` (RAG pipeline optimization) .
 
 ---
 
