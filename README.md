@@ -21,7 +21,7 @@
 
 ## 🚀 About Me
 
-- 🎓 **B.Tech in Computer Science & Engineering** @ **Amity University, Uttar Pradesh** *(2023–2027 · CGPA: **8.64/10**)*
+- 🎓 **B.Tech in Computer Science & Engineering** 
 - 💼 **Ex-Software Intern** @ **Hitachi Systems Pvt. Ltd.** — Built FastAPI RESTful APIs for an AI-powered Video-to-Presentation framework, cutting generation time and system latency by **65%**.
 - 📄 **Published Researcher** — Presented *"Explainable Multimodal Deep Learning Framework for Chest Disease Diagnosis from X-ray Images and Radiology Reports"* at **STSD-2026**.
 - 📈 **Competitive Programmer** — **900+ DSA problems** solved across LeetCode, Codeforces, GeeksforGeeks & Coding Ninjas | **1850+ LeetCode rating**.
